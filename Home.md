@@ -7,4 +7,4 @@ Welcome to the haskell-time-series wiki!
 * Possible solution: `TimeStamp` constraints definitely needs to be enforced at time-series creation, so perhaps write a `IsSeries` type-class equipped with all creation methods (`create`, `createUnsafe`, `fromTuples` etc...) only. Otherwise leave it as it is, and have TimeStamp type-class as a constraint, wherever a time-series is being created, although the function creating the time-series might not explicitly need TimeStamp functionalities
 
 ### Performance
-Currently implemented with Data.Map, i.e. binary search tree performance
+Currently implemented with Data.Map, i.e. binary search tree performance. Alternatives : Data.Vector
